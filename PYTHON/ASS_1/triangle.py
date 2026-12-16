@@ -1,0 +1,7 @@
+h=int(input("Enter Height :"))
+l=int(input("Enter Length :"))
+s1=int(input("Enter side 1 :"))
+s2=int(input("Enter side 2 :"))
+s3=int(input("Enter side 3 :"))
+print(f"Area of Traiangle = {0.5*l*h}")
+print(f"Side of rectangle = {s1+s2+s3}")
